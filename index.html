@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PL-300 Trainer</title>
+  <meta name="description" content="Self-assessment trainer for the Microsoft PL-300 Power BI Data Analyst exam: the ExamTopics community questions with re-checked answers, timed mock exams, readiness dashboard.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23334155'/%3E%3Cpath d='M9 23V15M16 23V9M23 23V18' stroke='white' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <script>
+    try { var t = localStorage.getItem('pl300.theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/dashboard">PL-300 Trainer</a>
+      <nav class="mainnav" aria-label="Main">
+        <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+        <a href="#/practice" data-route="practice">Practice</a>
+        <a href="#/mock" data-route="mock">Mock exam</a>
+        <a href="#/stats" data-route="stats">Statistics</a>
+        <a href="#/skills" data-route="skills">Skills</a>
+        <a href="#/tasks" data-route="tasks">Tasks</a>
+        <a href="#/data" data-route="data">Data</a>
+      </nav>
+      <div class="topbar-right">
+        <a id="mock-pill" class="mock-pill" href="#/mock" hidden></a>
+        <a id="sync-pill" class="sync-pill" href="#/data" hidden></a>
+        <button id="theme-btn" class="theme-btn" type="button">Theme</button>
+      </div>
+    </div>
+  </header>
+  <div id="banner"></div>
+  <main id="app" class="container" tabindex="-1">
+    <p class="muted">Loading the question bank…</p>
+  </main>
+  <footer class="footer container">
+    <p class="muted small">Self-assessment trainer for Microsoft PL-300 (Power BI Data Analyst), using the ExamTopics community
+      questions with re-checked answer keys. Not affiliated with Microsoft. Progress stays in your browser unless you sync it to your own GitHub gist.</p>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="container">This trainer needs JavaScript.</p></noscript>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
